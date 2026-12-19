@@ -3,124 +3,38 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Detectra – Jasa Koreksi Tugas Online</title>
-<meta name="description" content="Detectra mengoreksi PR, esai, makalah, dan jurnal dengan teliti. Terima catatan revisi, nilai, dan saran perbaikan lewat WhatsApp.">
+<title>Detectra – Jasa Koreksi Tugas Online untuk SMP, SMA & Kuliah</title>
+<meta name="description" content="Detectra mengoreksi PR, esai, makalah, dan jurnal dengan teliti. Terima catatan revisi, nilai, dan saran perbaikan lewat WhatsApp. Mulai dari Rp12.000.">
+<meta property="og:title" content="Detectra – Jasa Koreksi Tugas Online untuk SMP, SMA & Kuliah">
+<meta property="og:description" content="Detectra mengoreksi PR, esai, makalah, dan jurnal dengan teliti. Terima catatan revisi, nilai, dan saran perbaikan lewat WhatsApp. Mulai dari Rp12.000.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="Logo/logodetectra.png">
 <link rel="icon" href="Logo/logodetectra.png">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-<style>
-/* Detectra - tampilan (warna, kartu, slider, WhatsApp, dll) */
-:root{--bs-primary:#3B82F6;--bs-primary-rgb:59,130,246;--amber:#F59E0B;--r:16px}
-[data-bs-theme=light]{--bs-body-bg:#F9FAFB;--bs-body-color:#111827;--card:#fff}
-[data-bs-theme=dark]{--bs-body-bg:#0f172a;--bs-body-color:#e5e7eb;--card:#1e293b}
-body{font-family:system-ui,-apple-system,sans-serif;scroll-padding-top:70px}
-h1,h2,h3,h4,h5,.brand{font-family:Poppins,system-ui,sans-serif}
-section{padding:72px 0}
-.btn-primary{--bs-btn-bg:#3B82F6;--bs-btn-border-color:#3B82F6;--bs-btn-hover-bg:#2563EB;--bs-btn-hover-border-color:#2563EB}
-.btn-amber{background:var(--amber);color:#111827;border:0;font-weight:600;transition:.2s}
-.btn-amber:hover{background:#3B82F6;color:#fff;transform:translateY(-2px)}
-.btn,.form-control,.form-select{border-radius:12px}
-.navbar{backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bs-body-bg) 85%,transparent)}
-.brand{font-weight:700;color:#3B82F6!important}
-.navbar .nav-link.active{color:#3B82F6;font-weight:600;position:relative}
-.navbar .nav-link.active::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:3px;border-radius:3px;background:#F59E0B}
-.hero{background:radial-gradient(circle at 85% 10%,rgba(245,158,11,.18),transparent 40%),radial-gradient(circle at 10% 90%,rgba(59,130,246,.18),transparent 45%);padding:96px 0 72px}
-.hero h1{font-weight:700;font-size:clamp(2rem,5vw,3.4rem);line-height:1.15}
-.mark{background:linear-gradient(transparent 62%,rgba(245,158,11,.5) 0)}
-.cardx{background:var(--card);border-radius:var(--r);box-shadow:0 6px 24px rgba(0,0,0,.07);padding:24px;height:100%;transition:transform .25s,box-shadow .25s;border:1px solid rgba(128,128,128,.12)}
-.cardx:hover{transform:scale(1.03);box-shadow:0 12px 32px rgba(59,130,246,.18)}
-.ico{width:48px;height:48px;border-radius:12px;background:rgba(59,130,246,.12);color:#3B82F6;display:grid;place-items:center;font-size:1.4rem;margin-bottom:14px;flex:none}
-.step{width:56px;height:56px;border-radius:50%;background:var(--amber);color:#111827;font:700 1.3rem Poppins;display:grid;place-items:center;margin:0 auto 12px}
-.price-card.pop{border:2px solid #3B82F6}
-.price{font:700 2rem Poppins}
-.reveal{opacity:0;transform:translateY(20px);transition:.6s}
-.reveal.in{opacity:1;transform:none}
-.est{background:rgba(59,130,246,.1);border-radius:12px;padding:14px 16px}
-.page{min-height:60vh}
-footer{background:#111827;color:#cbd5e1}
-footer a{color:#cbd5e1;text-decoration:none}footer a:hover{color:var(--amber)}
-.logo-foot{height:96px;width:auto;object-fit:contain;background:#fff;border-radius:14px;padding:2px 10px}
-/* WhatsApp */
-.wa-float{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;border:0;background:#25D366;color:#fff;display:grid;place-items:center;font-size:1.7rem;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:1030;transition:.2s}
-.wa-float:hover{transform:scale(1.1);color:#fff}
-.wa-box{position:fixed;right:18px;bottom:86px;width:min(340px,calc(100vw - 36px));background:var(--card);border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.28);z-index:1030;overflow:hidden;border:1px solid rgba(128,128,128,.2)}
-.wa-head{background:#075E54;color:#fff;padding:12px 14px;display:flex;justify-content:space-between;align-items:center}
-.wa-body{background:rgba(37,211,102,.09);padding:12px;max-height:60vh;overflow:auto}
-.wa-bubble{background:var(--card);border-radius:12px 12px 12px 4px;padding:10px 12px;margin-bottom:8px;font-size:.9rem;box-shadow:0 1px 2px rgba(0,0,0,.12)}
-.wa-box .btn-outline-success{background:var(--card)}
-/* Testimoni dan portofolio */
-.testi-wrap{position:relative;padding:0 6px}
-.testi-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:6px 4px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.testi-track::-webkit-scrollbar{display:none}
-.testi-slide{flex:0 0 calc((100% - 32px)/3);scroll-snap-align:start;min-width:0}
-.testi-slide .cardx:hover{transform:none}
-.testi-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:42px;height:42px;border-radius:50%;border:1px solid rgba(128,128,128,.3);background:var(--card);color:var(--bs-body-color);display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.18);font-size:1.1rem}
-.testi-nav:hover{background:#3B82F6;color:#fff}
-.testi-nav:disabled{opacity:.35;pointer-events:none}
-.testi-nav.prev{left:-14px}.testi-nav.next{right:-14px}
-@media(max-width:991px){.testi-slide{flex-basis:calc((100% - 16px)/2)}}
-@media(max-width:575px){.testi-slide{flex-basis:88%}.testi-nav.prev{left:-6px}.testi-nav.next{right:-6px}}
-.testi-car{border-radius:12px;overflow:hidden;background:#111;border:1px solid rgba(128,128,128,.25)}
-.testi-car .carousel-item img{width:100%;height:340px;object-fit:contain;background:#111;cursor:zoom-in;display:block}
-.testi-car .carousel-indicators{margin-bottom:.4rem}
-.testi-car .carousel-control-prev,.testi-car .carousel-control-next{width:14%}
-.testi-car .carousel-control-prev-icon,.testi-car .carousel-control-next-icon{background-color:rgba(0,0,0,.55);border-radius:50%;background-size:55%;width:2rem;height:2rem}
-.testi-count{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.6);color:#fff;font-size:.75rem;padding:2px 9px;border-radius:20px;z-index:2}
-@media(max-width:575px){.testi-car .carousel-item img{height:320px}}
-.testi-photos{display:grid;gap:8px}
-.chat-th{aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:var(--card);border:1px solid rgba(128,128,128,.25);cursor:zoom-in;padding:0;width:100%;transition:transform .2s}
-.chat-th:hover{transform:scale(1.04)}
-.chat-th img{width:100%;height:100%;object-fit:cover;display:block}
-.testi-empty,.pf-none{display:grid;place-content:center;justify-items:center;gap:6px;text-align:center;border:2px dashed rgba(128,128,128,.45);border-radius:12px;color:#6b7280;font-size:.85rem;padding:24px 10px}
-.testi-empty{aspect-ratio:16/9}
-.pf{cursor:pointer}
-.pf-cover{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:12px;border:1px solid rgba(128,128,128,.25);display:block}
-.pf-none{aspect-ratio:4/3;padding:10px}
-.pf-desc{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-#galCar .carousel-indicators{margin-bottom:.5rem}
-.pf-gen{display:grid;place-content:center;justify-items:center;gap:6px;text-align:center;color:#fff;background:linear-gradient(135deg,#3B82F6,#1D4ED8);border:0;padding:12px}
-.pf-gen i{font-size:3rem;line-height:1}.pf-gen strong{font-family:Poppins,system-ui,sans-serif}
-.pm-frame{width:100%;height:70vh;border:1px solid rgba(128,128,128,.3);border-radius:12px;background:#fff;display:block}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}}
-
-/* Cek status order */
-.st-steps{list-style:none;margin:0;padding:0}
-.st-steps li{position:relative;padding:0 0 18px 44px;min-height:40px}
-.st-steps li::before{content:"";position:absolute;left:15px;top:30px;bottom:0;width:2px;background:rgba(128,128,128,.35)}
-.st-steps li:last-child::before{display:none}
-.st-dot{position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:2px solid rgba(128,128,128,.45);color:#6b7280;font-size:.9rem}
-.st-steps li.done .st-dot{background:#198754;border-color:#198754;color:#fff}
-.st-steps li.done::before{background:#198754}
-.st-steps li.now .st-dot{background:#3B82F6;border-color:#3B82F6;color:#fff;box-shadow:0 0 0 5px rgba(59,130,246,.22)}
-.st-steps li.now strong{color:#3B82F6}
-/* Artikel */
-.artikel h2{font-size:1.35rem;font-weight:700;margin:1.8rem 0 .6rem}
-.artikel p,.artikel li{line-height:1.85}
-.artikel ul{padding-left:1.2rem}
-
-</style>
+<link href="css/style.css" rel="stylesheet">
 </head>
 <body>
 
 <nav class="navbar navbar-expand-lg sticky-top border-bottom">
  <div class="container">
-  <a class="navbar-brand brand fs-4" href="#home"><i class="bi bi-patch-check-fill"></i> Detectra</a>
+  <a class="navbar-brand brand fs-4" href="index.html"><i class="bi bi-patch-check-fill"></i> Detectra</a>
   <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
   <div class="collapse navbar-collapse" id="nav">
    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
-    <li class="nav-item"><a class="nav-link" href="#home">Beranda</a></li>
-    <li class="nav-item"><a class="nav-link" href="#layanan">Layanan &amp; Harga</a></li>
-    <li class="nav-item"><a class="nav-link" href="#portofolio">Portofolio</a></li>
-    <li class="nav-item"><a class="nav-link" href="#testimoni">Testimoni</a></li>
-    <li class="nav-item"><a class="nav-link" href="#status">Cek Status</a></li>
+    <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Beranda</a></li>
+    <li class="nav-item"><a class="nav-link" href="layanan.html">Layanan &amp; Harga</a></li>
+    <li class="nav-item"><a class="nav-link" href="portofolio.html">Portofolio</a></li>
+    <li class="nav-item"><a class="nav-link" href="testimoni.html">Testimoni</a></li>
+    <li class="nav-item"><a class="nav-link" href="status.html">Cek Status</a></li>
     <li class="nav-item ms-lg-2"><button id="themeBtn" class="btn btn-sm btn-outline-secondary" aria-label="Mode gelap"><i class="bi bi-moon-stars"></i></button></li>
    </ul>
   </div>
  </div>
 </nav>
 
-<main class="page" id="page-home">
+<main id="page-home">
 <header class="hero">
  <div class="container">
   <div class="row align-items-center g-5">
@@ -128,8 +42,8 @@ footer a{color:#cbd5e1;text-decoration:none}footer a:hover{color:var(--amber)}
     <span class="badge rounded-pill text-bg-warning mb-3">Untuk siswa SMP, SMA &amp; mahasiswa</span>
     <h1>Tugasmu dikoreksi dengan teliti, <span class="mark">sebelum dikumpulkan.</span></h1>
     <p class="lead my-4">Kirim PR, esai, makalah, atau jurnal. Terima catatan revisi, penilaian, dan saran perbaikan yang jelas dan bisa langsung kamu pakai.</p>
-    <a href="#order" class="btn btn-amber btn-lg px-4 me-2">Order Sekarang</a>
-    <a href="#harga" class="btn btn-outline-primary btn-lg px-4">Lihat Harga</a>
+    <a href="order.html" class="btn btn-amber btn-lg px-4 me-2">Order Sekarang</a>
+    <a href="layanan.html#harga" class="btn btn-outline-primary btn-lg px-4">Lihat Harga</a>
    </div>
    <div class="col-lg-5">
     <div class="cardx reveal">
@@ -168,7 +82,7 @@ footer a{color:#cbd5e1;text-decoration:none}footer a:hover{color:var(--amber)}
   <h2 class="text-center fw-bold mb-2">Testimoni</h2>
   <p class="text-center text-secondary mb-4">Percakapan dengan pelanggan Detectra.</p>
   <div id="homeTesti"></div>
-  <div class="text-center mt-4"><a href="#testimoni" class="btn btn-outline-primary">Lihat semua testimoni</a></div>
+  <div class="text-center mt-4"><a href="testimoni.html" class="btn btn-outline-primary">Lihat semua testimoni</a></div>
  </div>
 </section>
 
@@ -177,216 +91,13 @@ footer a{color:#cbd5e1;text-decoration:none}footer a:hover{color:var(--amber)}
   <h2 class="text-center fw-bold mb-2">Artikel</h2>
   <p class="text-center text-secondary mb-5">Tips menulis dan memeriksa tugas supaya hasilnya lebih rapi.</p>
   <div class="row g-4">
-<div class="col-md-6 col-lg-4"><article class="cardx d-flex flex-column"><div class="ico"><i class="bi bi-journal-text"></i></div><h3 class="h5"><a class="text-reset text-decoration-none stretched-link" href="#artikel-cara-menulis-esai">Cara Menulis Esai yang Baik: Struktur dan Langkah Mudahnya</a></h3><p class="small text-secondary">Esai yang rapi dimulai dari satu gagasan utama dan kerangka sederhana. Ini langkah-langkahnya.</p><div class="small text-secondary mt-auto"><i class="bi bi-calendar3"></i> 17 Desember 2026 &middot; <i class="bi bi-clock"></i> 5 menit baca</div></article></div>
-<div class="col-md-6 col-lg-4"><article class="cardx d-flex flex-column"><div class="ico"><i class="bi bi-journal-text"></i></div><h3 class="h5"><a class="text-reset text-decoration-none stretched-link" href="#artikel-kesalahan-umum-tugas-tulis">7 Kesalahan Umum dalam Tugas Tulis dan Cara Memperbaikinya</a></h3><p class="small text-secondary">Dari salah ketik sampai tidak sesuai instruksi, ini kesalahan yang paling sering terjadi dan cara menghindarinya.</p><div class="small text-secondary mt-auto"><i class="bi bi-calendar3"></i> 17 Desember 2026 &middot; <i class="bi bi-clock"></i> 4 menit baca</div></article></div>
-<div class="col-md-6 col-lg-4"><article class="cardx d-flex flex-column"><div class="ico"><i class="bi bi-journal-text"></i></div><h3 class="h5"><a class="text-reset text-decoration-none stretched-link" href="#artikel-cek-tugas-sebelum-dikumpulkan">Daftar Cek Tugas Sebelum Dikumpulkan</a></h3><p class="small text-secondary">Lima kelompok pertanyaan singkat yang bisa kamu pakai untuk memeriksa tugas sendiri dalam beberapa menit.</p><div class="small text-secondary mt-auto"><i class="bi bi-calendar3"></i> 17 Desember 2026 &middot; <i class="bi bi-clock"></i> 3 menit baca</div></article></div>
+<div class="col-md-6 col-lg-4"><article class="cardx d-flex flex-column"><div class="ico"><i class="bi bi-journal-text"></i></div><h3 class="h5"><a class="text-reset text-decoration-none stretched-link" href="artikel-cara-menulis-esai.html">Cara Menulis Esai yang Baik: Struktur dan Langkah Mudahnya</a></h3><p class="small text-secondary">Esai yang rapi dimulai dari satu gagasan utama dan kerangka sederhana. Ini langkah-langkahnya.</p><div class="small text-secondary mt-auto"><i class="bi bi-calendar3"></i> 17 Desember 2026 &middot; <i class="bi bi-clock"></i> 5 menit baca</div></article></div>
+<div class="col-md-6 col-lg-4"><article class="cardx d-flex flex-column"><div class="ico"><i class="bi bi-journal-text"></i></div><h3 class="h5"><a class="text-reset text-decoration-none stretched-link" href="artikel-kesalahan-umum-tugas-tulis.html">7 Kesalahan Umum dalam Tugas Tulis dan Cara Memperbaikinya</a></h3><p class="small text-secondary">Dari salah ketik sampai tidak sesuai instruksi, ini kesalahan yang paling sering terjadi dan cara menghindarinya.</p><div class="small text-secondary mt-auto"><i class="bi bi-calendar3"></i> 17 Desember 2026 &middot; <i class="bi bi-clock"></i> 4 menit baca</div></article></div>
+<div class="col-md-6 col-lg-4"><article class="cardx d-flex flex-column"><div class="ico"><i class="bi bi-journal-text"></i></div><h3 class="h5"><a class="text-reset text-decoration-none stretched-link" href="artikel-cek-tugas-sebelum-dikumpulkan.html">Daftar Cek Tugas Sebelum Dikumpulkan</a></h3><p class="small text-secondary">Lima kelompok pertanyaan singkat yang bisa kamu pakai untuk memeriksa tugas sendiri dalam beberapa menit.</p><div class="small text-secondary mt-auto"><i class="bi bi-calendar3"></i> 17 Desember 2026 &middot; <i class="bi bi-clock"></i> 3 menit baca</div></article></div>
   </div>
  </div>
 </section>
 </main>
-
-<main class="page" id="page-layanan">
-<section>
- <div class="container">
-  <h2 class="text-center fw-bold mb-2">Layanan &amp; Harga</h2>
-  <p class="text-center text-secondary mb-5">Pilih sesuai jenjangmu, lalu lihat harga dan paketnya di bawah.</p>
-  <div class="row g-4" id="svcGrid"></div>
- </div>
-</section>
-<section id="harga" class="bg-body-secondary">
- <div class="container">
-  <h2 class="text-center fw-bold mb-3">Harga &amp; paket</h2>
-  <div class="d-flex justify-content-center mb-4"><ul class="nav nav-pills" id="lvlTabs"></ul></div>
-  <div class="row g-4 justify-content-center" id="priceGrid"></div>
- </div>
-</section>
-</main>
-
-<main class="page" id="page-portofolio">
-<section>
- <div class="container">
-  <h2 class="text-center fw-bold mb-2">Portofolio</h2>
-  <p class="text-center text-secondary mb-4">Contoh hasil koreksi Detectra. Klik kartu untuk melihat penjelasan dan file hasilnya.</p>
-  <div class="d-flex justify-content-center gap-2 flex-wrap mb-4" id="portFilter"></div>
-  <div class="row g-4" id="portGrid"></div>
- </div>
-</section>
-</main>
-
-<main class="page" id="page-testimoni">
-<section class="bg-body-secondary">
- <div class="container">
-  <h2 class="text-center fw-bold mb-2">Testimoni</h2>
-  <p class="text-center text-secondary mb-4">Satu kartu = satu transaksi. Tekan panah di samping untuk melihat testimoni lain, panah di foto untuk bukti chat lainnya, klik foto untuk memperbesar.</p>
-  <div id="testiGrid"></div>
- </div>
-</section>
-</main>
-
-<main class="page" id="page-order">
-<section class="bg-body-secondary">
- <div class="container" style="max-width:760px">
-  <h2 class="text-center fw-bold mb-4">Order koreksi tugas</h2>
-  <form id="orderForm" class="cardx" novalidate>
-   <div class="row g-3">
-    <div class="col-12"><label class="form-label" for="nama">Nama lengkap *</label><input id="nama" class="form-control" required minlength="3"><div class="invalid-feedback">Isi nama minimal 3 huruf.</div></div>
-    <div class="col-12"><label class="form-label" for="kontak">No. WhatsApp atau email *</label><input id="kontak" class="form-control" placeholder="0812xxxx atau nama@email.com" required><div class="invalid-feedback">Isi nomor WhatsApp (9–14 digit) atau email yang valid.</div></div>
-    <div class="col-md-6"><label class="form-label" for="jenjang">Jenjang *</label><select id="jenjang" class="form-select" required><option value="">Pilih jenjang</option><option>SMP</option><option>SMA</option><option>Kuliah</option></select><div class="invalid-feedback">Pilih jenjang.</div></div>
-    <div class="col-md-6"><label class="form-label" for="jenis">Jenis tugas</label><select id="jenis" class="form-select"></select></div>
-    <div class="col-md-6"><label class="form-label" for="paket">Paket layanan</label><select id="paket" class="form-select"><option>Basic</option><option selected>Lengkap</option></select></div>
-    <div class="col-md-6"><label class="form-label" for="deadline">Deadline (opsional)</label><input id="deadline" type="date" class="form-control"></div>
-    <div class="col-12"><div class="est d-flex justify-content-between align-items-center"><span>Estimasi biaya</span><strong id="estimasi" class="fs-5">Pilih jenjang dulu</strong></div></div>
-    <div class="col-12"><label class="form-label" for="file">Upload file (PDF, DOC, JPG, PNG, maks 10 MB)</label><input id="file" type="file" class="form-control" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"><div id="fileInfo" class="small mt-1 text-secondary"></div></div>
-    <div class="col-12"><label class="form-label" for="catatan">Catatan tambahan (boleh berisi link tugas)</label><textarea id="catatan" rows="3" class="form-control"></textarea></div>
-    <div class="col-12 d-grid"><button type="button" class="btn btn-success btn-lg" data-send="wa"><i class="bi bi-whatsapp"></i> Kirim ke WhatsApp</button></div>
-   </div>
-  </form>
- </div>
-</section>
-</main>
-
-<main class="page" id="page-status">
-<section class="bg-body-secondary">
- <div class="container" style="max-width:720px">
-  <h2 class="text-center fw-bold mb-2">Cek status order</h2>
-  <p class="text-center text-secondary mb-4">Masukkan kode order yang kamu terima saat memesan, misalnya <strong>DTX-AB12CD</strong>.</p>
-  <form id="statusForm" class="cardx" novalidate>
-   <label class="form-label" for="kode">Kode order</label>
-   <div class="input-group">
-    <input id="kode" class="form-control" placeholder="DTX-XXXXXX" autocomplete="off" maxlength="14" required>
-    <button class="btn btn-primary" type="submit"><i class="bi bi-search"></i> Cek status</button>
-   </div>
-   <div id="kodeErr" class="text-danger small mt-2" hidden>Format kode tidak sesuai. Contoh: DTX-AB12CD.</div>
-   <div class="small text-secondary mt-2">Status diperbarui oleh admin secara manual. Kalau kodemu belum muncul, coba lagi nanti atau hubungi admin.</div>
-  </form>
-  <div id="statusHasil" class="mt-4" aria-live="polite"></div>
- </div>
-</section>
-</main>
-
-<main class="page" id="page-artikel-cara-menulis-esai">
-<section>
- <div class="container artikel" style="max-width:760px">
-  <nav aria-label="breadcrumb"><ol class="breadcrumb small"><li class="breadcrumb-item"><a href="#home">Beranda</a></li><li class="breadcrumb-item"><a href="#home">Artikel</a></li><li class="breadcrumb-item active" aria-current="page">Cara Menulis Esai yang Baik: Struktur dan Langkah Mudahnya</li></ol></nav>
-  <article>
-   <h1 class="fw-bold h2">Cara Menulis Esai yang Baik: Struktur dan Langkah Mudahnya</h1>
-   <div class="small text-secondary mb-4"><i class="bi bi-person"></i> Tim Detectra &middot; <i class="bi bi-calendar3"></i> 17 Desember 2026 &middot; <i class="bi bi-clock"></i> 5 menit baca</div>
-   
-<p>Esai sering dianggap sulit, padahal polanya bisa dipelajari. Esai yang baik punya satu gagasan utama yang jelas, disusun dalam urutan yang mudah diikuti pembaca. Berikut langkah yang bisa kamu pakai untuk tugas SMP, SMA, maupun kuliah.</p>
-<h2>1. Pahami dulu instruksinya</h2>
-<p>Baca soal atau instruksi dosen dan guru dua kali. Catat jenis esainya (opini, penjelasan, atau argumentasi), jumlah kata, dan format yang diminta. Banyak nilai berkurang bukan karena isinya buruk, tetapi karena instruksinya terlewat.</p>
-<h2>2. Tentukan gagasan utama (tesis)</h2>
-<p>Tesis adalah satu atau dua kalimat yang menyatakan pendapat atau pokok bahasan esaimu. Contoh: "Pembatasan gawai di kelas membantu siswa lebih fokus, selama aturannya jelas dan konsisten." Dari kalimat inilah seluruh esai berkembang.</p>
-<h2>3. Buat kerangka sederhana</h2>
-<ul>
-<li><strong>Pendahuluan:</strong> pengantar singkat, latar masalah, dan tesis.</li>
-<li><strong>Isi:</strong> beberapa paragraf, tiap paragraf membahas satu alasan atau gagasan pendukung.</li>
-<li><strong>Penutup:</strong> rangkuman dan kesimpulan, tanpa memunculkan hal yang benar-benar baru.</li>
-</ul>
-<h2>4. Susun paragraf dengan pola yang rapi</h2>
-<p>Satu paragraf sebaiknya memuat satu gagasan. Pola yang mudah: kalimat utama, penjelasan, contoh atau bukti, lalu kalimat penutup yang menghubungkannya kembali ke tesis. Kalau satu paragraf membahas dua hal berbeda, pecah menjadi dua paragraf.</p>
-<h2>5. Gunakan kalimat yang jelas</h2>
-<p>Kalimat yang sangat panjang membuat pembaca kehilangan arah. Usahakan satu kalimat memuat satu gagasan, dan gunakan kata penghubung seperti "selain itu", "namun", dan "oleh karena itu" agar alurnya mengalir.</p>
-<h2>6. Revisi sebelum dikumpulkan</h2>
-<p>Jangan langsung dikirim setelah selesai menulis. Endapkan sebentar, lalu baca ulang dengan pertanyaan berikut:</p>
-<ul>
-<li>Apakah tesisnya jelas dan dibahas sampai akhir?</li>
-<li>Apakah tiap paragraf fokus pada satu gagasan?</li>
-<li>Apakah ejaan, tanda baca, dan huruf kapital sudah benar?</li>
-<li>Apakah semua kutipan dan sumber dicantumkan?</li>
-</ul>
-<p>Membaca dengan suara keras sering membantu menemukan kalimat yang janggal. Kalau mau pendapat dari orang lain, minta seseorang membaca esaimu dan menandai bagian yang membingungkan.</p>
-
-  </article>
-  <div class="cardx mt-5 text-center"><h4 class="fw-bold">Mau tugasmu diperiksa dulu?</h4><p class="mb-3">Kirim tugasmu ke Detectra dan terima catatan revisi serta saran perbaikan lewat WhatsApp.</p><a href="#order" class="btn btn-amber btn-lg px-4">Order Sekarang</a> <a href="#harga" class="btn btn-outline-primary btn-lg px-4">Lihat Harga</a></div>
-  <h5 class="mt-5">Baca juga</h5><ul><li><a href="#artikel-kesalahan-umum-tugas-tulis">7 Kesalahan Umum dalam Tugas Tulis dan Cara Memperbaikinya</a></li><li><a href="#artikel-cek-tugas-sebelum-dikumpulkan">Daftar Cek Tugas Sebelum Dikumpulkan</a></li><li><a href="#home">Semua artikel di Beranda</a></li></ul>
- </div>
-</section>
-</main>
-
-<main class="page" id="page-artikel-kesalahan-umum-tugas-tulis">
-<section>
- <div class="container artikel" style="max-width:760px">
-  <nav aria-label="breadcrumb"><ol class="breadcrumb small"><li class="breadcrumb-item"><a href="#home">Beranda</a></li><li class="breadcrumb-item"><a href="#home">Artikel</a></li><li class="breadcrumb-item active" aria-current="page">7 Kesalahan Umum dalam Tugas Tulis dan Cara Memperbaikinya</li></ol></nav>
-  <article>
-   <h1 class="fw-bold h2">7 Kesalahan Umum dalam Tugas Tulis dan Cara Memperbaikinya</h1>
-   <div class="small text-secondary mb-4"><i class="bi bi-person"></i> Tim Detectra &middot; <i class="bi bi-calendar3"></i> 17 Desember 2026 &middot; <i class="bi bi-clock"></i> 4 menit baca</div>
-   
-<p>Banyak tugas kehilangan nilai karena kesalahan yang sebenarnya mudah dihindari. Berikut tujuh yang paling sering muncul, beserta cara memperbaikinya.</p>
-<h2>1. Salah ketik dan kesalahan ejaan</h2>
-<p>Huruf yang tertukar, spasi ganda, atau kata yang salah tulis terlihat sepele, tetapi mengurangi kesan teliti. <strong>Perbaikan:</strong> baca ulang tugasmu dari awal sampai akhir setelah selesai, dan jangan hanya mengandalkan pemeriksa otomatis.</p>
-<h2>2. Tidak ada gagasan utama</h2>
-<p>Tulisan yang berputar-putar tanpa pokok yang jelas membuat pembaca bingung. <strong>Perbaikan:</strong> tulis satu kalimat tesis atau tujuan di bagian awal, lalu cek apakah tiap paragraf mendukungnya.</p>
-<h2>3. Kalimat terlalu panjang</h2>
-<p>Satu kalimat yang memuat banyak gagasan sulit dipahami. <strong>Perbaikan:</strong> pecah menjadi dua atau tiga kalimat pendek, dan hubungkan dengan kata penghubung yang tepat.</p>
-<h2>4. Paragraf tidak fokus</h2>
-<p>Satu paragraf membahas beberapa hal sekaligus. <strong>Perbaikan:</strong> pastikan satu paragraf hanya berisi satu gagasan, dan pecah paragraf kalau gagasannya sudah berganti.</p>
-<h2>5. Mengutip tanpa menyebut sumber</h2>
-<p>Memakai ide atau kalimat orang lain tanpa mencantumkan sumbernya bisa dianggap plagiarisme. <strong>Perbaikan:</strong> catat sumber sejak awal, tulis ulang dengan kata-katamu sendiri, dan cantumkan kutipan serta daftar pustaka sesuai format yang diminta.</p>
-<h2>6. Tidak sesuai instruksi</h2>
-<p>Jumlah kata kurang, format salah, atau soal yang dijawab tidak sesuai pertanyaan. <strong>Perbaikan:</strong> buat daftar centang dari instruksi, lalu cocokkan satu per satu sebelum dikumpulkan.</p>
-<h2>7. Tidak membaca ulang sebelum dikumpulkan</h2>
-<p>Tugas yang selesai mepet deadline sering langsung dikirim tanpa pemeriksaan. <strong>Perbaikan:</strong> sisakan waktu minimal beberapa jam sebelum batas pengumpulan untuk membaca ulang, atau minta orang lain memeriksanya.</p>
-<p>Kalau kamu ingin ada yang memeriksa tugasmu lebih dulu, itulah yang kami kerjakan di Detectra.</p>
-
-  </article>
-  <div class="cardx mt-5 text-center"><h4 class="fw-bold">Mau tugasmu diperiksa dulu?</h4><p class="mb-3">Kirim tugasmu ke Detectra dan terima catatan revisi serta saran perbaikan lewat WhatsApp.</p><a href="#order" class="btn btn-amber btn-lg px-4">Order Sekarang</a> <a href="#harga" class="btn btn-outline-primary btn-lg px-4">Lihat Harga</a></div>
-  <h5 class="mt-5">Baca juga</h5><ul><li><a href="#artikel-cara-menulis-esai">Cara Menulis Esai yang Baik: Struktur dan Langkah Mudahnya</a></li><li><a href="#artikel-cek-tugas-sebelum-dikumpulkan">Daftar Cek Tugas Sebelum Dikumpulkan</a></li><li><a href="#home">Semua artikel di Beranda</a></li></ul>
- </div>
-</section>
-</main>
-
-<main class="page" id="page-artikel-cek-tugas-sebelum-dikumpulkan">
-<section>
- <div class="container artikel" style="max-width:760px">
-  <nav aria-label="breadcrumb"><ol class="breadcrumb small"><li class="breadcrumb-item"><a href="#home">Beranda</a></li><li class="breadcrumb-item"><a href="#home">Artikel</a></li><li class="breadcrumb-item active" aria-current="page">Daftar Cek Tugas Sebelum Dikumpulkan</li></ol></nav>
-  <article>
-   <h1 class="fw-bold h2">Daftar Cek Tugas Sebelum Dikumpulkan</h1>
-   <div class="small text-secondary mb-4"><i class="bi bi-person"></i> Tim Detectra &middot; <i class="bi bi-calendar3"></i> 17 Desember 2026 &middot; <i class="bi bi-clock"></i> 3 menit baca</div>
-   
-<p>Sebelum menekan tombol kirim, luangkan beberapa menit untuk memeriksa tugasmu dengan daftar di bawah. Cara ini bisa menghindarkan kesalahan kecil yang sering mengurangi nilai.</p>
-<h2>Instruksi</h2>
-<ul>
-<li>Apakah semua pertanyaan atau bagian yang diminta sudah dijawab?</li>
-<li>Apakah jumlah kata, halaman, dan batas waktu sesuai?</li>
-<li>Apakah format file yang diminta (misalnya PDF atau Word) sudah benar?</li>
-</ul>
-<h2>Isi</h2>
-<ul>
-<li>Apakah ada gagasan utama yang jelas dari awal sampai akhir?</li>
-<li>Apakah setiap pernyataan penting didukung alasan, contoh, atau sumber?</li>
-<li>Apakah kesimpulan sesuai dengan isi pembahasan?</li>
-</ul>
-<h2>Bahasa</h2>
-<ul>
-<li>Apakah ejaan, tanda baca, dan huruf kapital sudah benar?</li>
-<li>Apakah ada kalimat yang terlalu panjang atau sulit dipahami?</li>
-<li>Apakah istilah yang dipakai konsisten?</li>
-</ul>
-<h2>Format</h2>
-<ul>
-<li>Apakah judul, nama, dan identitas sudah dicantumkan sesuai aturan?</li>
-<li>Apakah jenis huruf, ukuran, dan spasi seragam?</li>
-<li>Apakah nomor halaman dan penomoran bagian sudah rapi?</li>
-</ul>
-<h2>Sumber</h2>
-<ul>
-<li>Apakah semua kutipan dan data mencantumkan sumbernya?</li>
-<li>Apakah daftar pustaka lengkap dan format penulisannya sama semua?</li>
-<li>Apakah bagian yang kamu ambil dari sumber sudah ditulis ulang dengan kata-katamu sendiri?</li>
-</ul>
-<p>Kalau waktunya cukup, simpan tugasmu satu malam, lalu baca lagi dengan kepala yang segar. Kesalahan sering baru terlihat setelah jeda.</p>
-
-  </article>
-  <div class="cardx mt-5 text-center"><h4 class="fw-bold">Mau tugasmu diperiksa dulu?</h4><p class="mb-3">Kirim tugasmu ke Detectra dan terima catatan revisi serta saran perbaikan lewat WhatsApp.</p><a href="#order" class="btn btn-amber btn-lg px-4">Order Sekarang</a> <a href="#harga" class="btn btn-outline-primary btn-lg px-4">Lihat Harga</a></div>
-  <h5 class="mt-5">Baca juga</h5><ul><li><a href="#artikel-cara-menulis-esai">Cara Menulis Esai yang Baik: Struktur dan Langkah Mudahnya</a></li><li><a href="#artikel-kesalahan-umum-tugas-tulis">7 Kesalahan Umum dalam Tugas Tulis dan Cara Memperbaikinya</a></li><li><a href="#home">Semua artikel di Beranda</a></li></ul>
- </div>
-</section>
-</main>
-
-<div id="ctaStrip" class="py-5 text-center" hidden style="background:linear-gradient(135deg,#3B82F6,#2563EB);color:#fff">
- <div class="container"><h3 class="fw-bold">Siap kirim tugasmu?</h3><p class="mb-3">Pilih paket, isi form, dan hasil koreksi dikirim lewat WhatsApp.</p><a href="#order" class="btn btn-amber btn-lg px-4">Order Sekarang</a></div>
-</div>
 
 <footer class="py-5">
  <div class="container">
@@ -411,386 +122,19 @@ footer a{color:#cbd5e1;text-decoration:none}footer a:hover{color:var(--amber)}
 <button type="button" class="wa-float" id="waFloat" aria-label="Chat WhatsApp" aria-expanded="false" aria-controls="waBox"><i class="bi bi-whatsapp"></i></button>
 
 
-
 <div class="modal fade" id="galModal" tabindex="-1" aria-labelledby="galTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable"><div class="modal-content" style="border-radius:16px;overflow:hidden">
  <div class="modal-header"><div><h5 class="modal-title mb-1" id="galTitle"></h5><div id="galMeta" class="d-flex gap-1 flex-wrap"></div></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
  <div class="modal-body p-0"><div id="galCar" class="carousel slide"></div><p id="galDesc" class="p-3 mb-0 small"></p></div>
 </div></div></div>
 
-<div class="modal fade" id="portModal" tabindex="-1" aria-labelledby="pmTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered modal-xl modal-dialog-scrollable"><div class="modal-content" style="border-radius:16px;overflow:hidden">
- <div class="modal-header"><div><h5 class="modal-title mb-1" id="pmTitle"></h5><div id="pmMeta" class="d-flex gap-1 flex-wrap"></div></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
- <div class="modal-body"><h6 class="fw-bold">Penjelasan singkat</h6><p id="pmDesc"></p><h6 class="fw-bold">File hasil tugas</h6><div id="pmFile"></div></div>
-</div></div></div>
-
-<div class="modal fade" id="okModal" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content text-center p-4" style="border-radius:16px">
- <div class="display-3 text-success"><i class="bi bi-check-circle-fill"></i></div>
- <h4>Terima kasih, pesananmu sedang diproses</h4>
- <p class="mb-1">Kode order kamu:</p><h3 id="okKode" class="text-primary"></h3>
- <p class="small text-secondary">Sebutkan kode ini saat menghubungi admin. Simpan kodenya, lalu pantau progres di <a href="#status">halaman Cek Status</a>.</p>
- <div id="okFile" class="alert alert-warning text-start small d-none">
-  <strong><i class="bi bi-paperclip"></i> File belum terkirim otomatis.</strong>
-  <div id="okFileName" class="my-1 fw-semibold"></div>
-  <div id="okFileHow">Di chat WhatsApp yang terbuka, tekan ikon klip/<b>+</b> lalu pilih <b>Dokumen</b> atau <b>Galeri</b> dan pilih file ini.</div>
-  <button type="button" id="okShare" class="btn btn-success btn-sm mt-2 d-none"><i class="bi bi-whatsapp"></i> Kirim file lewat WhatsApp</button>
- </div>
- <button class="btn btn-primary" data-bs-dismiss="modal">Tutup</button>
-</div></div></div>
-
 <div class="toast-container position-fixed top-0 end-0 p-3" style="z-index:1090"><div id="toast" class="toast align-items-center border-0 text-white" role="alert"><div class="d-flex"><div class="toast-body" id="toastMsg"></div><button class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button></div></div></div>
 
-
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script>
-/* ===== data.js ===== */
-/* DATA YANG BISA KAMU UBAH: harga, paket, jenis tugas, portofolio, dan testimoni */
-/* ===== DATA YANG BISA KAMU UBAH ===== */
-const WA="6285712833094", MAIL="admin@koreksitugas.id";
-const PKG=["Basic","Lengkap"];
-const LEVELS=["SMP","SMA","Kuliah"];
-const SERVICES={
- koreksi:{nama:"Koreksi Tugas",icon:"bi-pencil-square",
-  sub:"Tugasmu diperiksa, lalu kamu menerima catatan revisi, penilaian, dan saran perbaikan.",
-  harga:{SMP:[12000,22000],SMA:[15000,30000],Kuliah:[20000,35000]},
-  paket:[
-   ["Koreksi + saran perbaikan singkat","6–12 jam",["Koreksi ejaan, tata bahasa, dan kesalahan jawaban","Saran perbaikan singkat"]],
-   ["Koreksi + komentar detail, nilai, dan cek ulang","12–48 jam",["Semua isi paket Basic","Komentar detail per bagian atau soal","Saran revisi yang terarah","Nilai beserta alasannya","1x cek ulang setelah kamu merevisi"]]],
-  kartu:{SMP:["PR, esai, dan laporan sederhana.","6–24 jam"],SMA:["Makalah, esai, laporan, tugas bahasa.","6–24 jam"],Kuliah:["Jurnal, laporan, esai ilmiah.","6–48 jam"]}}};
-const JENIS={SMP:["PR","Esai","Laporan sederhana","Ringkasan"],SMA:["Makalah","Esai","Laporan","Tugas bahasa"],Kuliah:["Jurnal","Laporan","Esai ilmiah","Makalah"]};
-
-/* Portofolio: contoh hasil koreksimu.
-   Tiap blok = 1 kartu. Ganti judul, jenjang, jenis, paket, dan penjelasan singkatnya.
-   file   = file hasil tugas yang bisa dilihat pengunjung. Simpan di folder "Portofolio".
-            PDF paling disarankan (tampil langsung di website). DOC/DOCX hanya bisa diunduh,
-            atau tampil langsung bila website sudah online. JPG/PNG juga bisa.
-   sampul = gambar sampul kartu (opsional, tanpa ekstensi juga boleh). Kalau kosong, sampul dibuat otomatis.
-   Tambah kartu baru dengan menyalin satu blok. jenjang: "SMP", "SMA", "Kuliah". paket: "Basic" atau "Lengkap". */
-const PORT=[
- {judul:"Koreksi Daftar Kosakata TOEIC (601–750)",jenjang:"Kuliah",jenis:"Kosakata TOEIC",paket:"Lengkap",
-  deskripsi:"Koreksi daftar kosakata TOEIC nomor 601–750 beserta arti, jenis kata (PoS), dan contoh kalimatnya. 23 entri diperbaiki: arti diperjelas sesuai konteks dan contoh kalimat dibuat lebih alami. Di akhir dokumen ada catatan tambahan untuk beberapa kata. Bagian asli tidak diubah, hasil koreksi ditambahkan di bagian bawah.",
-  sampul:"Portofolio/sampul1.png",file:"Portofolio/porto1.pdf"},
- {judul:"Koreksi Jawaban Manajemen Strategik",jenjang:"Kuliah",jenis:"Esai / Jawaban Uraian",paket:"Lengkap",
-  deskripsi:"Koreksi lembar jawaban tugas Manajemen Strategik (5 soal: Red Ocean vs Blue Ocean, strategi generik Porter, implementasi diferensiasi, PESTEL, dan Lima Kekuatan Porter). Jawaban asli dibiarkan utuh, lalu di bagian akhir ditambahkan bagian \"Saran Perbaikan\" yang menunjukkan masalah tiap jawaban beserta usulan revisinya.",
-  sampul:"Portofolio/sampul2.png",file:"Portofolio/porto2.pdf"}];
-
-/* Testimoni: 10 kartu. Tiap kartu punya judul, jenjang, dan paket yang dipilih pelanggan,
-   lalu 2 sampai 3 foto bukti chat di bawahnya. Simpan foto di folder "Review" dengan nama t1-1, t1-2, t1-3, t2-1, dst.
-   Isi judul/jenjang/paket pada kartu yang sudah ada fotonya. Kartu yang fotonya kosong tampil sebagai kotak "segera hadir". */
-const TESTI=[
- {judul:"",jenjang:"",paket:"",foto:["Review/pembayaran1.jpg","Review/t.jpg","Review/t1-3"]},
- {judul:"",jenjang:"",paket:"",foto:["Review/pembayaran2.jpg","Review/testimoni2.jpg","Review/order2.jpg"]},
- {judul:"",jenjang:"",paket:"",foto:["Review/pembayaran3.jpg","Review/testimoni3.jpg","Review/t3-3"]},
- {judul:"",jenjang:"",paket:"",foto:["Review/pembayara4.jpg","Review/t4-2","Review/t4-3"]},
- {judul:"",jenjang:"",paket:"",foto:["Review/pembayaran5.jpg","Review/t5-2","Review/t5-3"]},
- {judul:"",jenjang:"",paket:"",foto:["Review/pembayaran6.jpg","Review/t6-2","Review/t6-3"]},
- {judul:"",jenjang:"",paket:"",foto:["Review/pembayaran7.jpg","Review/t7-2","Review/t7-3"]},
- {judul:"",jenjang:"",paket:"",foto:["Review/t8-1","Review/t8-2","Review/t8-3"]},
- {judul:"",jenjang:"",paket:"",foto:["Review/t9-1","Review/t9-2","Review/t9-3"]},
- {judul:"",jenjang:"",paket:"",foto:["Review/t10-1","Review/t10-2","Review/t10-3"]},
-];
-/* ===== AKHIR DATA ===== */
-
-
-/* ===== status-data.js ===== */
-/* DATA STATUS ORDER (diisi admin).
-   Cara pakai: saat ada pesanan masuk lewat WhatsApp, salin "Kode order" dari pesannya,
-   lalu tambahkan satu baris di ORDERS. Ubah "status" kalau progresnya berubah, lalu unggah ulang file ini.
-   status harus persis salah satu dari STATUS_STEPS di bawah (atau "Dibatalkan").
-   Jangan isi nama atau data pribadi pelanggan di sini, karena file ini bisa dilihat publik.
-   update  = tanggal terakhir diperbarui (tahun-bulan-tanggal).
-   catatan = pesan singkat untuk pelanggan (boleh kosong).
-
-   Contoh (hapus tanda komentar kalau mau dipakai):
-   {kode:"DTX-AB12CD", status:"Sedang dikoreksi", update:"2026-12-17", catatan:"Estimasi selesai besok siang."},
-*/
-const STATUS_STEPS=[
- ["Menunggu pembayaran","Pesanan diterima. Silakan selesaikan pembayaran sesuai arahan admin."],
- ["Pembayaran diterima","Pembayaran sudah dikonfirmasi. Tugasmu masuk antrean koreksi."],
- ["Sedang dikoreksi","Tugasmu sedang diperiksa dan dibuatkan catatan revisi."],
- ["Selesai","Koreksi selesai. Hasilnya dikirim lewat WhatsApp."]
-];
-const ORDERS=[
- // Tambahkan pesanan di sini
-];
-
-
-/* ===== umum.js ===== */
-/* Dipakai semua halaman: fungsi bantu, harga terendah, notifikasi, mode gelap, animasi muncul */
-const $=s=>document.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
-const rp=n=>"Rp "+n.toLocaleString("id-ID");
-const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const SVC_KEYS=Object.keys(SERVICES);
-const minPrice=k=>Math.min(...Object.values(SERVICES[k].harga).map(a=>a[0]));
-const badge=(t,c)=>t?`<span class="badge text-bg-${c}">${esc(t)}</span>`:"";
-let lvl=new URLSearchParams(location.search).get("jenjang");if(!LEVELS.includes(lvl))lvl="SMP";
-
-// Harga terendah di teks
-$$("[data-min]").forEach(e=>{const k=e.dataset.min;e.textContent=rp(k==="all"?Math.min(...SVC_KEYS.map(minPrice)):minPrice(k))});
-
-
-function toast(m,t="success"){const el=$("#toast");el.className=`toast align-items-center border-0 text-white text-bg-${t}`;$("#toastMsg").textContent=m;bootstrap.Toast.getOrCreateInstance(el,{delay:3500}).show()}
-
-
-// Dark mode
-function setTheme(t){document.documentElement.dataset.bsTheme=t;$("#themeBtn").innerHTML=`<i class="bi bi-${t=="dark"?"sun":"moon-stars"}"></i>`;try{localStorage.setItem("dtx_theme",t)}catch(e){}}
-let savedTheme="light";try{savedTheme=localStorage.getItem("dtx_theme")||"light"}catch(e){}
-setTheme(savedTheme);
-$("#themeBtn").onclick=()=>setTheme(document.documentElement.dataset.bsTheme=="dark"?"light":"dark");
-
-
-// Fade-in on scroll
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
-addEventListener("DOMContentLoaded",()=>$$(".reveal").forEach(el=>io.observe(el)));
-document.documentElement.style.scrollBehavior="smooth";
-
-
-/* ===== harga.js ===== */
-/* Halaman Layanan, Harga, dan ringkasan paket di Beranda */
-const S0=SERVICES.koreksi;
-if($("#svcGrid")){
-$("#svcGrid").innerHTML=LEVELS.map(l=>`<div class="col-md-4 reveal"><div class="cardx d-flex flex-column"><div class="ico"><i class="bi ${S0.icon}"></i></div><h4>${S0.nama} ${l}</h4><p>${S0.kartu[l][0]}</p><p class="small text-secondary mt-auto"><i class="bi bi-clock"></i> Estimasi ${S0.kartu[l][1]}</p><a href="#harga" class="btn btn-outline-primary" data-lvl="${l}">Lihat harga ${l}</a></div></div>`).join("");
-
-}
-if($("#heroPaket")){
-// Ringkasan paket di hero
-$("#heroPaket").innerHTML=PKG.map((p,i)=>`<div class="d-flex justify-content-between align-items-start gap-3 mb-2"><div><strong>${p}</strong><div class="small text-secondary">${esc(S0.paket[i][0])}</div></div><div class="small text-nowrap">mulai ${rp(Math.min(...LEVELS.map(l=>S0.harga[l][i])))}</div></div>`).join("");
-
-
-}
-if($("#priceGrid")){
-// Harga
-function renderPrice(){
- const S=SERVICES.koreksi;
- $("#lvlTabs").innerHTML=LEVELS.map(k=>`<li class="nav-item"><button class="nav-link ${k==lvl?"active":""}" data-k="${k}">${k}</button></li>`).join("");
- $$("#lvlTabs button").forEach(b=>b.onclick=()=>{lvl=b.dataset.k;renderPrice()});
- $("#priceGrid").innerHTML=S.harga[lvl].map((p,i)=>`<div class="col-md-6 col-lg-5"><div class="cardx price-card ${i==1?"pop":""}">${i==1?'<span class="badge text-bg-warning mb-2">Paling laris</span>':""}<h5>${PKG[i]}</h5><div class="price">${rp(p)}</div><p class="mt-2 mb-2 fw-semibold">${esc(S.paket[i][0])}</p><ul class="list-unstyled small mb-3">${S.paket[i][2].map(f=>`<li class="mb-1"><i class="bi bi-check-circle-fill text-success"></i> ${esc(f)}</li>`).join("")}</ul><p class="small text-secondary"><i class="bi bi-clock"></i> Hasil dalam ${S.paket[i][1]}</p><button class="btn btn-primary w-100" data-pick="${i}">Pilih ${PKG[i]}</button></div></div>`).join("");
- $$("[data-pick]").forEach(b=>b.onclick=()=>{$("#jenjang").value=lvl;fillJenis();$("#paket").value=PKG[b.dataset.pick];est();location.hash="order"});
-}
-renderPrice();
-
-
-$$("[data-lvl]").forEach(b=>b.onclick=()=>{lvl=b.dataset.lvl;renderPrice()});
-}
-
-
-/* ===== order.js ===== */
-/* Halaman Order: form, validasi, dan kirim ke WhatsApp */
-// Form order
-function fillJenis(){const j=$("#jenjang").value;$("#jenis").innerHTML=(j?[...JENIS[j],"Lainnya (tulis di catatan)"]:["Pilih jenjang dulu"]).map(x=>`<option>${x}</option>`).join("")}
-function est(){const j=$("#jenjang").value;if(!j){$("#estimasi").textContent="Pilih jenjang dulu";return}
- $("#estimasi").textContent=rp(SERVICES.koreksi.harga[j][PKG.indexOf($("#paket").value)])}
-$("#jenjang").onchange=()=>{fillJenis();est();chk($("#jenjang"))};$("#paket").onchange=est;fillJenis();
-// Isi otomatis dari halaman Harga: order.html?jenjang=SMA&paket=Lengkap
-(function(){const q=new URLSearchParams(location.search),j=q.get("jenjang"),p=q.get("paket");
- if(LEVELS.includes(j)){$("#jenjang").value=j;fillJenis()}
- if(PKG.includes(p))$("#paket").value=p;
- est()})();
-$("#deadline").min=new Date().toISOString().slice(0,10);
-
-const validators={
- nama:v=>v.trim().length>=3,
- kontak:v=>{v=v.trim();return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)||/^(\+?62|0)\d{8,13}$/.test(v.replace(/[\s-]/g,""))},
- jenjang:v=>!!v};
-function chk(el){const ok=validators[el.id](el.value);el.classList.toggle("is-invalid",!ok);el.classList.toggle("is-valid",ok);return ok}
-["nama","kontak","jenjang"].forEach(id=>$("#"+id).addEventListener("input",e=>chk(e.target)));
-
-$("#file").onchange=e=>{const f=e.target.files[0],o=$("#fileInfo");if(!f){o.textContent="";return}
- const ok=/\.(pdf|docx?|jpe?g|png)$/i.test(f.name);
- if(!ok||f.size>10*1048576){e.target.value="";o.textContent="";toast(ok?"Ukuran file melebihi 10 MB.":"Format file harus PDF, DOC, JPG, atau PNG.","danger");return}
- o.textContent=`${f.name} (${f.size>1048576?(f.size/1048576).toFixed(2)+" MB":Math.ceil(f.size/1024)+" KB"})`};
-
-
-function buildMsg(kode){const f=$("#file").files[0],S=SERVICES.koreksi,pi=PKG.indexOf($("#paket").value),dl=$("#deadline").value;
- const tgl=dl?new Date(dl+"T00:00:00").toLocaleDateString("id-ID",{day:"numeric",month:"long",year:"numeric"}):"-";
- return `Halo Detectra 👋\nSaya ingin memesan jasa koreksi tugas.\n\n*Kode order:* ${kode}\n\n*Data pemesan*\nNama: ${$("#nama").value.trim()}\nKontak: ${$("#kontak").value.trim()}\n\n*Detail pesanan*\nJenjang: ${$("#jenjang").value}\nJenis tugas: ${$("#jenis").value}\nPaket: ${$("#paket").value} (${S.paket[pi][0]})\nEstimasi biaya: ${$("#estimasi").textContent}\nEstimasi selesai: ${S.paket[pi][1]}\nDeadline: ${tgl}\nFile: ${f?f.name+" (saya lampirkan di chat ini)":"-"}\nCatatan: ${$("#catatan").value.trim()||"-"}\n\nMohon konfirmasi ketersediaan, total biaya, dan cara pembayarannya ya. Terima kasih 🙏`}
-let pendingFile=null;
-const canShareFile=f=>!!(f&&navigator.canShare&&navigator.canShare({files:[f]}));
-function afterSend(kode,f,sent){
- const btn=$$("[data-send]");btn.forEach(b=>{b.disabled=false;if(b.dataset.old)b.innerHTML=b.dataset.old});
- pendingFile=f&&!sent?f:null;
- const box=$("#okFile");box.classList.toggle("d-none",!pendingFile);
- if(pendingFile){$("#okFileName").textContent=pendingFile.name;$("#okShare").classList.toggle("d-none",!canShareFile(pendingFile))}
- $("#okKode").textContent=kode;new bootstrap.Modal("#okModal").show();toast(sent?"Pesanan dan file terkirim.":"Pesanan berhasil dibuat.");
- $("#orderForm").reset();$$("#orderForm .is-valid,#orderForm .is-invalid").forEach(e=>e.classList.remove("is-valid","is-invalid"));$("#fileInfo").textContent="";fillJenis();est()}
-$("#okShare").onclick=async()=>{if(!pendingFile)return;
- try{await navigator.share({files:[pendingFile],title:"File tugas Detectra",text:"File tugas untuk Detectra"});$("#okFile").classList.add("d-none");toast("File dikirim.")}
- catch(e){if(e.name!=="AbortError")toast("Gagal membagikan file. Lampirkan manual lewat WhatsApp.","danger")}};
-$$("[data-send]").forEach(btn=>btn.onclick=async()=>{
- const ok=["nama","kontak","jenjang"].map(id=>chk($("#"+id))).every(Boolean);
- if(!ok){toast("Lengkapi data yang wajib diisi.","danger");return}
- const kode="DTX-"+Math.random().toString(36).slice(2,8).toUpperCase(), msg=buildMsg(kode), f=$("#file").files[0]||null;
- btn.dataset.old=btn.innerHTML;btn.disabled=true;btn.innerHTML='<span class="spinner-border spinner-border-sm"></span> Memproses...';
- const url=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
- // HP: kirim file + teks langsung lewat menu Bagikan (pilih WhatsApp, lalu kontak Detectra)
- if(canShareFile(f)){
-  try{await navigator.share({files:[f],text:msg+"\n\n(Kirim ke WhatsApp Detectra: 0857-1283-3094)"});afterSend(kode,f,true);return}
-  catch(e){if(e.name==="AbortError"){btn.disabled=false;btn.innerHTML=btn.dataset.old;return}}
- }
- // Komputer / browser tanpa dukungan: buka chat dengan teks, file dilampirkan manual
- setTimeout(()=>{if(!window.open(url,"_blank"))location.href=url;afterSend(kode,f,false)},600)});
-
-
-/* ===== foto.js ===== */
-/* Dipakai portofolio dan testimoni: cari foto yang ada + galeri carousel besar */
-// Foto: cari gambar yang benar-benar ada (ekstensi dicoba otomatis bila tidak ditulis)
-const EXTS=["jpg","png","jpeg","webp"];
-function probe(base){
- const list=/\.\w{2,4}$/.test(base)?[base]:EXTS.map(e=>base+"."+e);
- return new Promise(res=>{let i=0;(function next(){
-  if(i>=list.length)return res(null);
-  const im=new Image();im.onload=()=>res(list[i]);im.onerror=()=>{i++;next()};im.src=list[i]})()});
-}
-const probeAll=bases=>Promise.all(bases.map(probe)).then(r=>r.filter(Boolean));
-
-// Galeri carousel (dipakai portofolio dan testimoni)
-function openGallery(o){
- $("#galTitle").textContent=o.judul;$("#galMeta").innerHTML=o.badges||"";
- $("#galDesc").textContent=o.deskripsi||"";$("#galDesc").hidden=!o.deskripsi;
- const car=$("#galCar"),old=bootstrap.Carousel.getInstance(car);if(old)old.dispose();
- const n=o.foto.length,st=o.start||0;
- car.innerHTML=n?`${n>1?`<div class="carousel-indicators">${o.foto.map((_,i)=>`<button type="button" data-bs-target="#galCar" data-bs-slide-to="${i}" ${i==st?'class="active" aria-current="true"':""} aria-label="Foto ${i+1}"></button>`).join("")}</div>`:""}<div class="carousel-inner">${o.foto.map((src,i)=>`<div class="carousel-item${i==st?" active":""}"><img src="${esc(src)}" class="d-block w-100" alt="${esc(o.judul)}, foto ${i+1}" style="max-height:70vh;object-fit:contain;background:#111"></div>`).join("")}</div>${n>1?'<button class="carousel-control-prev" type="button" data-bs-target="#galCar" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Sebelumnya</span></button><button class="carousel-control-next" type="button" data-bs-target="#galCar" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Berikutnya</span></button>':""}`:'<div class="text-center text-secondary py-5">Foto belum ditambahkan.</div>';
- if(n>1)new bootstrap.Carousel(car,{interval:false,touch:true});
- bootstrap.Modal.getOrCreateInstance("#galModal").show();
-}
-
-
-/* ===== portofolio.js ===== */
-/* Halaman Portofolio */
-// Portofolio
-const fileExt=f=>((f||"").split("?")[0].match(/\.(\w+)$/)||[])[1]?.toLowerCase()||"";
-const fileIcon=f=>({pdf:"bi-file-earmark-pdf",doc:"bi-file-earmark-word",docx:"bi-file-earmark-word",jpg:"bi-file-earmark-image",jpeg:"bi-file-earmark-image",png:"bi-file-earmark-image",webp:"bi-file-earmark-image"}[fileExt(f)]||"bi-file-earmark-text");
-function fileViewer(file){
- if(!file)return '<div class="testi-empty"><i class="bi bi-file-earmark fs-2"></i><span>File hasil belum ditambahkan</span></div>';
- const ext=fileExt(file),url=encodeURI(file),name=file.split("/").pop();
- const btns=`<div class="d-flex gap-2 flex-wrap mt-3"><a class="btn btn-primary" href="${esc(url)}" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Buka di tab baru</a><a class="btn btn-outline-primary" href="${esc(url)}" download><i class="bi bi-download"></i> Unduh file</a></div>`;
- let view;
- if(ext==="pdf")view=`<iframe class="pm-frame" src="${esc(url)}" title="File hasil tugas"></iframe>`;
- else if(["jpg","jpeg","png","webp"].includes(ext))view=`<img class="w-100 rounded" style="max-height:70vh;object-fit:contain;background:#111" src="${esc(url)}" alt="File hasil tugas">`;
- else if((ext==="doc"||ext==="docx")&&/^https?:$/.test(location.protocol))view=`<iframe class="pm-frame" src="https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(new URL(file,location.href).href)}" title="File hasil tugas"></iframe>`;
- else view=`<div class="est d-flex align-items-center gap-3"><i class="bi ${fileIcon(file)} fs-1 text-primary"></i><div><strong>${esc(name)}</strong><div class="small text-secondary">${ext==="doc"||ext==="docx"?"Dokumen Word tidak bisa ditampilkan langsung di sini. Buka atau unduh filenya.":"Buka atau unduh file untuk melihatnya."}</div></div></div>`;
- return view+btns;
-}
-function openPort(p){
- $("#pmTitle").textContent=p.judul;
- $("#pmMeta").innerHTML=badge(p.jenjang,"primary")+badge(p.jenis,"info")+badge(p.paket?"Paket "+p.paket:"","warning");
- $("#pmDesc").textContent=p.deskripsi||"";
- $("#pmFile").innerHTML=fileViewer(p.file);
- bootstrap.Modal.getOrCreateInstance("#portModal").show();
-}
-$("#portModal").addEventListener("hidden.bs.modal",()=>{$("#pmFile").innerHTML=""});
-let pf="Semua",portData=[];
-function renderPort(){
- $("#portFilter").innerHTML=["Semua",...LEVELS].map(x=>`<button class="btn btn-sm ${x==pf?"btn-primary":"btn-outline-primary"} rounded-pill px-3" data-f="${x}">${x}</button>`).join("");
- $$("#portFilter button").forEach(b=>b.onclick=()=>{pf=b.dataset.f;renderPort()});
- const list=portData.filter(x=>pf=="Semua"||x.p.jenjang==pf);
- const cards=list.map(({p,cover},k)=>`<div class="col-md-6 col-lg-4"><div class="cardx pf d-flex flex-column" role="button" tabindex="0" data-k="${k}" aria-label="Lihat penjelasan dan file: ${esc(p.judul)}">${cover?`<img class="pf-cover" src="${esc(cover)}" alt="Sampul ${esc(p.judul)}">`:`<div class="pf-cover pf-gen"><i class="bi ${fileIcon(p.file)}"></i><strong>${esc(p.jenis||p.judul)}</strong><small>${esc(p.jenjang||"")}</small></div>`}<div class="d-flex gap-1 flex-wrap my-2">${badge(p.jenjang,"primary")}${badge(p.jenis,"info")}${badge(p.paket?"Paket "+p.paket:"","warning")}</div><h5>${esc(p.judul)}</h5><p class="small text-secondary pf-desc">${esc(p.deskripsi||"")}</p><span class="btn btn-outline-primary btn-sm mt-auto"><i class="bi bi-eye"></i> Lihat penjelasan dan file</span></div></div>`).join("");
- const more=pf=="Semua"?'<div class="col-md-6 col-lg-4"><div class="testi-empty h-100" style="min-height:220px"><i class="bi bi-folder2-open fs-2"></i><span>Portofolio lainnya segera hadir</span></div></div>':"";
- $("#portGrid").innerHTML=cards+more||'<p class="text-center text-secondary">Belum ada portofolio untuk pilihan ini.</p>';
- $$("#portGrid .pf").forEach(c=>{const {p}=list[+c.dataset.k];const open=()=>openPort(p);
-  c.onclick=open;c.onkeydown=e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();open()}}});
-}
-Promise.all(PORT.map(p=>p.sampul?probe(p.sampul):Promise.resolve(null))).then(r=>{portData=PORT.map((p,i)=>({p,cover:r[i]}));renderPort()});
-
-
-/* ===== testimoni.js ===== */
-/* Testimoni: slider kartu dan slider foto (halaman Testimoni dan cuplikan di Beranda) */
-// Testimoni: 1 transaksi = 1 slider (carousel) di dalam kartunya
-function testiCards(items,pre){
- return items.map(({t,i,fotos})=>{const id=`tc-${pre}-${i}`,n=fotos.length;
-  const slider=n?`<div class="testi-car position-relative"><div id="${id}" class="carousel slide" aria-label="Foto testimoni ${i+1}">${n>1?`<span class="testi-count"><span data-cnt>1</span>/${n}</span><div class="carousel-indicators">${fotos.map((_,k)=>`<button type="button" data-bs-target="#${id}" data-bs-slide-to="${k}" ${k?"":'class="active" aria-current="true"'} aria-label="Foto ${k+1}"></button>`).join("")}</div>`:""}<div class="carousel-inner">${fotos.map((s,k)=>`<div class="carousel-item${k?"":" active"}"><img src="${esc(s)}" alt="Bukti chat ${k+1} dari ${n}, testimoni ${i+1}" title="Klik untuk memperbesar"></div>`).join("")}</div>${n>1?`<button class="carousel-control-prev" type="button" data-bs-target="#${id}" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Sebelumnya</span></button><button class="carousel-control-next" type="button" data-bs-target="#${id}" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Berikutnya</span></button>`:""}</div></div>`:'<div class="testi-empty"><i class="bi bi-chat-square-text fs-2"></i><span>Bukti chat segera hadir</span></div>';
-  return `<div class="testi-slide"><div class="cardx testi" data-i="${i}"><h5 class="mb-2">${esc(t.judul||"Testimoni "+(i+1))}</h5><div class="d-flex gap-1 flex-wrap mb-3">${badge(t.jenjang,"primary")}${badge(t.paket?"Paket "+t.paket:"","warning")}</div>${slider}</div></div>`}).join("");
-}
-function mountTesti(box,items,pre){
- box.innerHTML=`<div class="testi-wrap"><button type="button" class="testi-nav prev" aria-label="Sebelumnya"><i class="bi bi-chevron-left"></i></button><div class="testi-track">${testiCards(items,pre)}</div><button type="button" class="testi-nav next" aria-label="Berikutnya"><i class="bi bi-chevron-right"></i></button></div>`;
- const tr=$(".testi-track",box),pv=$(".prev",box),nx=$(".next",box);
- const upd=()=>{pv.disabled=tr.scrollLeft<=4;nx.disabled=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4;const hide=tr.scrollWidth<=tr.clientWidth+4;pv.hidden=nx.hidden=hide};
- const step=()=>{const f=tr.firstElementChild;return f?f.getBoundingClientRect().width+16:tr.clientWidth};
- pv.onclick=()=>tr.scrollBy({left:-step(),behavior:"smooth"});nx.onclick=()=>tr.scrollBy({left:step(),behavior:"smooth"});
- tr.addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);setTimeout(upd,50);
- wireTesti(box,items);
-}
-function wireTesti(box,items){
- $$(".testi",box).forEach(c=>{const it=items.find(x=>x.i==+c.dataset.i),t=it.t,car=$(".carousel",c);if(!car)return;
-  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const cr=new bootstrap.Carousel(car,{interval:6000,touch:false,ride:false,pause:"hover",wrap:true});
-  if(!reduce&&car.querySelectorAll(".carousel-item").length>1){ // geser otomatis hanya saat kartu terlihat, mulai bergantian
-   const delay=(+c.dataset.i%5)*1100;let tm;
-   new IntersectionObserver(es=>es.forEach(e=>{clearTimeout(tm);if(e.isIntersecting)tm=setTimeout(()=>cr.cycle(),delay);else cr.pause()}),{threshold:.6}).observe(c);
-   car.addEventListener("focusin",()=>cr.pause())}
-  const cnt=$("[data-cnt]",c);
-  car.addEventListener("slide.bs.carousel",e=>{if(cnt)cnt.textContent=e.to+1});
-  $$(".carousel-item img",c).forEach((im,k)=>im.onclick=()=>openGallery({judul:t.judul||"Testimoni "+(it.i+1),badges:badge(t.jenjang,"primary")+badge(t.paket?"Paket "+t.paket:"","warning"),foto:it.fotos,start:k}))});
-}
-Promise.all(TESTI.map(t=>probeAll(t.foto||[]))).then(r=>{
- const all=TESTI.map((t,i)=>({t,i,fotos:r[i]}));
- if($("#testiGrid"))mountTesti($("#testiGrid"),all,"g");
- const filled=all.filter(x=>x.fotos.length).slice(0,3);
- if($("#homeRev"))$("#homeRev").hidden=!filled.length;
- if($("#homeTesti"))mountTesti($("#homeTesti"),filled,"h");
-});
-
-
-/* ===== status.js ===== */
-/* Halaman Cek Status Order: cari kode di ORDERS (js/status-data.js) dan tampilkan progresnya */
-function normKode(v){v=String(v||"").trim().toUpperCase().replace(/\s+/g,"");if(/^[A-Z0-9]{6}$/.test(v))v="DTX-"+v;return v}
-const kodeOk=v=>/^DTX-[A-Z0-9]{6}$/.test(v);
-function tglID(t){const d=new Date(t+"T00:00:00");return isNaN(d)?"":d.toLocaleDateString("id-ID",{day:"numeric",month:"long",year:"numeric"})}
-function renderStatus(kode){
- const box=$("#statusHasil"),o=ORDERS.find(x=>normKode(x.kode)===kode);
- const wa=`https://wa.me/${WA}?text=${encodeURIComponent("Halo Detectra 👋\nSaya ingin menanyakan status order dengan kode "+kode+".")}`;
- const btn=`<a class="btn btn-outline-success mt-3" href="${esc(wa)}" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Tanya admin lewat WhatsApp</a>`;
- if(!o){box.innerHTML=`<div class="cardx"><div class="d-flex gap-3"><div class="ico"><i class="bi bi-search"></i></div><div><h5 class="mb-1">Kode belum ditemukan</h5><p class="small text-secondary mb-0">Kode <strong>${esc(kode)}</strong> belum ada di daftar. Status diperbarui admin secara manual, jadi mungkin pesananmu belum diproses. Pastikan kodenya benar, atau tanyakan ke admin.</p>${btn}</div></div></div>`;return}
- const idx=STATUS_STEPS.findIndex(s=>s[0]===o.status),batal=o.status==="Dibatalkan";
- const steps=STATUS_STEPS.map((s,i)=>{const cls=idx<0?"":i<idx||(idx===STATUS_STEPS.length-1&&i===idx)?"done":i===idx?"now":"";
-  return `<li class="${cls}"><span class="st-dot"><i class="bi ${cls==="done"?"bi-check-lg":cls==="now"?"bi-hourglass-split":"bi-circle"}"></i></span><strong>${esc(s[0])}</strong><div class="small text-secondary">${esc(s[1])}</div></li>`}).join("");
- const tgl=o.update?tglID(o.update):"";
- box.innerHTML=`<div class="cardx"><div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3"><div><div class="small text-secondary">Kode order</div><h4 class="mb-0 text-primary">${esc(kode)}</h4></div><span class="badge ${batal?"text-bg-danger":idx===STATUS_STEPS.length-1?"text-bg-success":"text-bg-primary"} fs-6">${esc(o.status)}</span></div>${batal?'<p class="mb-0">Pesanan ini dibatalkan. Hubungi admin kalau ada pertanyaan.</p>':`<ul class="st-steps">${steps}</ul>`}${o.catatan?`<div class="est small mt-2"><strong>Catatan admin:</strong> ${esc(o.catatan)}</div>`:""}${tgl?`<div class="small text-secondary mt-2">Diperbarui ${esc(tgl)}</div>`:""}${btn}</div>`;
-}
-function cekStatus(raw){
- const kode=normKode(raw),err=$("#kodeErr");$("#kode").value=kode;
- if(!kodeOk(kode)){err.hidden=false;$("#statusHasil").innerHTML="";return}
- err.hidden=true;renderStatus(kode)}
-$("#statusForm").addEventListener("submit",e=>{e.preventDefault();cekStatus($("#kode").value)});
-const q0=new URLSearchParams(location.search).get("kode");if(q0)cekStatus(q0);
-
-
-/* ===== whatsapp.js ===== */
-/* Tombol dan kotak chat WhatsApp (ada di semua halaman) */
-function waGreeting(){
- const lv=LEVELS.map(l=>`• Koreksi Tugas ${l}: mulai ${rp(SERVICES.koreksi.harga[l][0])}`).join("\n");
- const pk=SERVICES.koreksi.paket.map((p,i)=>`• ${PKG[i]}: ${p[0]}`).join("\n");
- return `Halo Detectra 👋\n\nSaya lihat website Detectra dan ingin tanya soal jasa koreksi tugas. Boleh dibantu?\n\n*Layanan yang saya lihat*\n${lv}\n\n*Pilihan paket*\n${pk}\n\n*Yang ingin saya konsultasikan*\nJenjang: \nJenis tugas: \nDeadline: \n\nTerima kasih 🙏`}
-
-// WhatsApp: widget "ada yang bisa dibantu"
-const waLink=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
-$("#waFoot").href=waLink(waGreeting());
-$("#waOffer").innerHTML=LEVELS.map(l=>`<div class="small">• Koreksi Tugas ${l}, mulai ${rp(SERVICES.koreksi.harga[l][0])}</div>`).join("")+`<div class="small mt-1 text-secondary">Paket: ${PKG.join(", ")}</div>`;
-const WA_TOPICS=[
- ["bi-cash-coin","Tanya harga & paket","Halo Detectra 👋\nSaya ingin tahu detail harga dan perbedaan paket Basic dan Lengkap untuk koreksi tugas. Boleh dijelaskan?"],
- ["bi-pencil-square","Mau order koreksi tugas","Halo Detectra 👋\nSaya ingin order koreksi tugas.\n\nJenjang: \nJenis tugas: \nPaket: \nDeadline: "],
- ["bi-clock","Tanya lama proses koreksi","Halo Detectra 👋\nBerapa lama proses koreksi untuk tugas saya? Saya butuh hasilnya sebelum deadline."],
- ["bi-chat-dots","Tanya hal lain",waGreeting()]];
-$("#waQuick").innerHTML=WA_TOPICS.map(t=>`<a class="btn btn-outline-success btn-sm text-start" target="_blank" rel="noopener" href="${waLink(t[2])}"><i class="bi ${t[0]}"></i> ${t[1]}</a>`).join("");
-function waToggle(open){$("#waBox").hidden=!open;$("#waFloat").setAttribute("aria-expanded",open)}
-$("#waFloat").onclick=()=>waToggle($("#waBox").hidden);
-$("#waClose").onclick=()=>waToggle(false);
-addEventListener("keydown",e=>{if(e.key=="Escape")waToggle(false)});
-
-
-/* ===== ROUTER: tiap menu menampilkan halamannya sendiri ===== */
-const PAGES={"home": "Detectra – Jasa Koreksi Tugas Online", "layanan": "Layanan & Harga", "portofolio": "Portofolio", "testimoni": "Testimoni", "order": "Order", "status": "Cek Status", "artikel-cara-menulis-esai": "Cara Menulis Esai yang Baik: Struktur dan Langkah Mudahnya", "artikel-kesalahan-umum-tugas-tulis": "7 Kesalahan Umum dalam Tugas Tulis dan Cara Memperbaikinya", "artikel-cek-tugas-sebelum-dikumpulkan": "Daftar Cek Tugas Sebelum Dikumpulkan"};
-const NO_CTA=new Set(["home","order","artikel-cara-menulis-esai","artikel-kesalahan-umum-tugas-tulis","artikel-cek-tugas-sebelum-dikumpulkan"]);
-function route(){let h=location.hash.slice(1),sec=null;
- if(h==="harga"){h="layanan";sec="harga"}
- if(!PAGES[h])h="home";
- $$(".page").forEach(p=>p.hidden=p.id!=="page-"+h);
- const nh=h.startsWith("artikel-")?"home":h;
- $$("#nav .nav-link").forEach(a=>{const on=a.getAttribute("href")==="#"+nh;a.classList.toggle("active",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
- $("#ctaStrip").hidden=NO_CTA.has(h);
- document.title=h==="home"?PAGES.home:PAGES[h]+" | Detectra";
- if(sec&&$("#"+sec))$("#"+sec).scrollIntoView();else window.scrollTo({top:0,behavior:"instant"});
- const c=bootstrap.Collapse.getInstance($("#nav"));if(c)c.hide();}
-addEventListener("hashchange",route);route();
-
-</script>
+<script src="js/data.js"></script>
+<script src="js/umum.js"></script>
+<script src="js/harga.js"></script>
+<script src="js/whatsapp.js"></script>
+<script src="js/foto.js"></script>
+<script src="js/testimoni.js"></script>
 </body>
 </html>

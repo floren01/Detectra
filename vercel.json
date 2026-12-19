@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    {"source": "/harga.html", "destination": "/layanan.html", "permanent": true},
+    {"source": "/artikel.html", "destination": "/", "permanent": true}
+  ]
+}

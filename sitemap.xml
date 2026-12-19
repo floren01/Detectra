@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://detectra.my.id/</loc>
-  </url>
+  <url><loc>https://www.detectra.my.id/</loc></url>
+  <url><loc>https://www.detectra.my.id/layanan.html</loc></url>
+  <url><loc>https://www.detectra.my.id/portofolio.html</loc></url>
+  <url><loc>https://www.detectra.my.id/testimoni.html</loc></url>
+  <url><loc>https://www.detectra.my.id/status.html</loc></url>
+  <url><loc>https://www.detectra.my.id/artikel-cara-menulis-esai.html</loc></url>
+  <url><loc>https://www.detectra.my.id/artikel-kesalahan-umum-tugas-tulis.html</loc></url>
+  <url><loc>https://www.detectra.my.id/artikel-cek-tugas-sebelum-dikumpulkan.html</loc></url>
+  <url><loc>https://www.detectra.my.id/order.html</loc></url>
 </urlset>
