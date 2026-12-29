@@ -27,7 +27,7 @@ function renderPort(){
  $$("#portFilter button").forEach(b=>b.onclick=()=>{pf=b.dataset.f;renderPort()});
  const list=portData.filter(x=>pf=="Semua"||x.p.jenjang==pf);
  const cards=list.map(({p,cover},k)=>`<div class="col-md-6 col-lg-4"><div class="cardx pf d-flex flex-column" role="button" tabindex="0" data-k="${k}" aria-label="Lihat penjelasan dan file: ${esc(p.judul)}">${cover?`<img class="pf-cover" src="${esc(cover)}" alt="Sampul ${esc(p.judul)}">`:`<div class="pf-cover pf-gen"><i class="bi ${fileIcon(p.file)}"></i><strong>${esc(p.jenis||p.judul)}</strong><small>${esc(p.jenjang||"")}</small></div>`}<div class="d-flex gap-1 flex-wrap my-2">${badge(p.jenjang,"primary")}${badge(p.jenis,"info")}${badge(p.paket?"Paket "+p.paket:"","warning")}</div><h5>${esc(p.judul)}</h5><p class="small text-secondary pf-desc">${esc(p.deskripsi||"")}</p><span class="btn btn-outline-primary btn-sm mt-auto"><i class="bi bi-eye"></i> Lihat penjelasan dan file</span></div></div>`).join("");
- const more=pf=="Semua"?'<div class="col-md-6 col-lg-4"><div class="testi-empty h-100" style="min-height:220px"><i class="bi bi-folder2-open fs-2"></i><span>Portofolio lainnya segera hadir</span></div></div>':"";
+ const more="";
  $("#portGrid").innerHTML=cards+more||'<p class="text-center text-secondary">Belum ada portofolio untuk pilihan ini.</p>';
  $$("#portGrid .pf").forEach(c=>{const {p}=list[+c.dataset.k];const open=()=>openPort(p);
   c.onclick=open;c.onkeydown=e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();open()}}});

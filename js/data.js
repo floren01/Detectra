@@ -8,9 +8,9 @@ const SERVICES={
   sub:"Tugasmu diperiksa, lalu kamu menerima catatan revisi, penilaian, dan saran perbaikan.",
   harga:{SMP:[12000,22000],SMA:[15000,30000],Kuliah:[20000,35000]},
   paket:[
-   ["Koreksi + saran perbaikan singkat","6–12 jam",["Koreksi ejaan, tata bahasa, dan kesalahan jawaban","Saran perbaikan singkat"]],
-   ["Koreksi + komentar detail, nilai, dan cek ulang","12–48 jam",["Semua isi paket Basic","Komentar detail per bagian atau soal","Saran revisi yang terarah","Nilai beserta alasannya","1x cek ulang setelah kamu merevisi"]]],
-  kartu:{SMP:["PR, esai, dan laporan sederhana.","6–24 jam"],SMA:["Makalah, esai, laporan, tugas bahasa.","6–24 jam"],Kuliah:["Jurnal, laporan, esai ilmiah.","6–48 jam"]}}};
+   ["Koreksi + saran perbaikan singkat","1–3 hari",["Koreksi ejaan, tata bahasa, dan kesalahan jawaban","Saran perbaikan singkat"]],
+   ["Koreksi + komentar detail, nilai, dan cek ulang","1–3 hari",["Semua isi paket Basic","Komentar detail per bagian atau soal","Saran revisi yang terarah","Nilai beserta alasannya","1x cek ulang setelah kamu merevisi"]]],
+  kartu:{SMP:["PR, esai, dan laporan sederhana.","1–3 hari"],SMA:["Makalah, esai, laporan, tugas bahasa.","1–3 hari"],Kuliah:["Jurnal, laporan, esai ilmiah.","1–3 hari"]}}};
 const JENIS={SMP:["PR","Esai","Laporan sederhana","Ringkasan"],SMA:["Makalah","Esai","Laporan","Tugas bahasa"],Kuliah:["Jurnal","Laporan","Esai ilmiah","Makalah"]};
 
 /* Portofolio: contoh hasil koreksimu.
