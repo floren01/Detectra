@@ -162,16 +162,16 @@ function drawAdmin(){
  $("#fQ").oninput=e=>{adminFilter.q=e.target.value;clearTimeout(drawAdmin.t);drawAdmin.t=setTimeout(()=>{drawAdmin();const q=$("#fQ");q.focus();q.setSelectionRange(q.value.length,q.value.length)},250)};
  $("#fSt").onchange=e=>{adminFilter.st=e.target.value;drawAdmin()};
  $$(".adm").forEach(c=>{const id=c.dataset.id,o=adminCache.find(x=>x.id===id);
-  const pesan=(t,ok)=>{let m=$(".adm-msg",c);if(!m){m=document.createElement("div");m.className="adm-msg small mt-2";c.appendChild(m)}m.className="adm-msg small mt-2 "+(ok?"text-success":"text-danger");m.textContent=t};
-  $('[data-act="save"]',c).onclick=async ev=>{const b=ev.currentTarget;b.disabled=true;const lama=b.textContent;b.textContent="Menyimpan...";
-   const upd={status:$('[data-f="status"]',c).value,catatan_admin:$('[data-f="catatan_admin"]',c).value.trim()||null};
+  const pesan=(t,ok)=>{let m=c.querySelector(".adm-msg");if(!m){m=document.createElement("div");m.className="adm-msg small mt-2";c.appendChild(m)}m.className="adm-msg small mt-2 "+(ok?"text-success":"text-danger");m.textContent=t};
+  c.querySelector('[data-act="save"]').onclick=async ev=>{const b=ev.currentTarget;b.disabled=true;const lama=b.textContent;b.textContent="Menyimpan...";
+   const upd={status:c.querySelector('[data-f="status"]').value,catatan_admin:c.querySelector('[data-f="catatan_admin"]').value.trim()||null};
    try{
     const {data,error}=await sb.from("orders").update(upd).eq("id",id).select();
     if(error)throw error;
     if(!data||!data.length)throw new Error("Tidak ada data yang berubah. Kemungkinan akun ini belum terdaftar sebagai admin di database (jalankan SQL admin lalu masuk ulang).");
     Object.assign(o,data[0]);drawAdmin();toast("Status disimpan.");
    }catch(x){pesan("Gagal menyimpan: "+errMsg(x),false);toast("Gagal menyimpan.","danger");b.disabled=false;b.textContent=lama}};
-  const fb=$('[data-act="file"]',c);if(fb)fb.onclick=async()=>{
+  const fb=c.querySelector('[data-act="file"]');if(fb)fb.onclick=async()=>{
    const lama=fb.innerHTML;fb.disabled=true;fb.textContent="Mengunduh...";
    try{
     const {data,error}=await sb.storage.from("tugas").download(o.file_path);
