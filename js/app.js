@@ -162,14 +162,25 @@ function drawAdmin(){
  $("#fQ").oninput=e=>{adminFilter.q=e.target.value;clearTimeout(drawAdmin.t);drawAdmin.t=setTimeout(()=>{drawAdmin();const q=$("#fQ");q.focus();q.setSelectionRange(q.value.length,q.value.length)},250)};
  $("#fSt").onchange=e=>{adminFilter.st=e.target.value;drawAdmin()};
  $$(".adm").forEach(c=>{const id=c.dataset.id,o=adminCache.find(x=>x.id===id);
-  $('[data-act="save"]',c).onclick=async ev=>{const b=ev.currentTarget;b.disabled=true;
+  const pesan=(t,ok)=>{let m=$(".adm-msg",c);if(!m){m=document.createElement("div");m.className="adm-msg small mt-2";c.appendChild(m)}m.className="adm-msg small mt-2 "+(ok?"text-success":"text-danger");m.textContent=t};
+  $('[data-act="save"]',c).onclick=async ev=>{const b=ev.currentTarget;b.disabled=true;const lama=b.textContent;b.textContent="Menyimpan...";
    const upd={status:$('[data-f="status"]',c).value,catatan_admin:$('[data-f="catatan_admin"]',c).value.trim()||null};
-   const {data,error}=await sb.from("orders").update(upd).eq("id",id).select().single();
-   if(error){toast(errMsg(error),"danger");b.disabled=false;return}
-   Object.assign(o,data);toast("Status disimpan.");drawAdmin()};
+   try{
+    const {data,error}=await sb.from("orders").update(upd).eq("id",id).select();
+    if(error)throw error;
+    if(!data||!data.length)throw new Error("Tidak ada data yang berubah. Kemungkinan akun ini belum terdaftar sebagai admin di database (jalankan SQL admin lalu masuk ulang).");
+    Object.assign(o,data[0]);drawAdmin();toast("Status disimpan.");
+   }catch(x){pesan("Gagal menyimpan: "+errMsg(x),false);toast("Gagal menyimpan.","danger");b.disabled=false;b.textContent=lama}};
   const fb=$('[data-act="file"]',c);if(fb)fb.onclick=async()=>{
-   const {data,error}=await sb.storage.from("tugas").createSignedUrl(o.file_path,120);
-   if(error){toast(errMsg(error),"danger");return}window.open(data.signedUrl,"_blank","noopener")}});
+   const lama=fb.innerHTML;fb.disabled=true;fb.textContent="Mengunduh...";
+   try{
+    const {data,error}=await sb.storage.from("tugas").download(o.file_path);
+    if(error)throw error;
+    const url=URL.createObjectURL(data),l=document.createElement("a");
+    l.href=url;l.download=o.file_name||"tugas";document.body.appendChild(l);l.click();l.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),4000);
+   }catch(x){pesan("Gagal mengunduh file: "+errMsg(x),false)}
+   fb.disabled=false;fb.innerHTML=lama}});
 }
 
 
