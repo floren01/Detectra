@@ -27,8 +27,7 @@
     <li class="nav-item"><a class="nav-link" href="layanan.html">Layanan &amp; Harga</a></li>
     <li class="nav-item"><a class="nav-link" href="portofolio.html">Portofolio</a></li>
     <li class="nav-item"><a class="nav-link" href="testimoni.html">Testimoni</a></li>
-    <li class="nav-item"><a class="nav-link" href="aplikasi.html">Aplikasi</a></li>
-    <li class="nav-item"><a class="nav-link active" href="status.html" aria-current="page">Cek Status</a></li>
+    <li class="nav-item"><a class="nav-link" href="aplikasi.html">Cek Status</a></li>
     <li class="nav-item ms-lg-2"><button id="themeBtn" class="btn btn-sm btn-outline-secondary" aria-label="Mode gelap"><i class="bi bi-moon-stars"></i></button></li>
    </ul>
   </div>
@@ -36,22 +35,12 @@
 </nav>
 
 <main id="page-status">
-<section class="bg-body-secondary">
- <div class="container" style="max-width:720px">
-  <h2 class="text-center fw-bold mb-2">Cek status order</h2>
-  <p class="text-center text-secondary mb-4">Masukkan kode order yang kamu terima saat memesan, misalnya <strong>DTX-AB12CD</strong>.</p>
-  <form id="statusForm" class="cardx" novalidate>
-   <label class="form-label" for="kode">Kode order</label>
-   <div class="input-group">
-    <input id="kode" class="form-control" placeholder="DTX-XXXXXX" autocomplete="off" maxlength="14" required>
-    <button class="btn btn-primary" type="submit"><i class="bi bi-search"></i> Cek status</button>
-   </div>
-   <div id="kodeErr" class="text-danger small mt-2" hidden>Format kode tidak sesuai. Contoh: DTX-AB12CD.</div>
-   <div class="small text-secondary mt-2">Status diperbarui oleh admin secara manual. Kalau kodemu belum muncul, coba lagi nanti atau hubungi admin.</div>
-  </form>
-  <div id="statusHasil" class="mt-4" aria-live="polite"></div>
- </div>
-</section>
+<section class="bg-body-secondary"><div class="container text-center" style="max-width:560px">
+ <h2 class="fw-bold">Cek Status sudah dipindah</h2>
+ <p class="text-secondary">Kamu akan dibawa otomatis. Kalau tidak, klik tombol di bawah.</p>
+ <a class="btn btn-primary" href="aplikasi.html#/cek">Buka Cek Status</a>
+</div></section>
+<script>(function(){var k=new URLSearchParams(location.search).get("kode");location.replace("aplikasi.html#/cek"+(k?"/"+encodeURIComponent(k):""))})();</script>
 </main>
 
 <div class="py-5 text-center" style="background:linear-gradient(135deg,#3B82F6,#2563EB);color:#fff">
@@ -87,11 +76,6 @@
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="js/data.js"></script>
-<script src="js/status-data.js"></script>
 <script src="js/umum.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
-<script src="js/supabase-config.js"></script>
-<script src="js/status.js"></script>
-<script src="js/whatsapp.js"></script>
 </body>
 </html>

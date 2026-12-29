@@ -17,7 +17,7 @@ function shell(active,inner){
  APP.innerHTML=`<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
   <div><div class="small text-secondary">Masuk sebagai</div><strong>${esc(user.email)}</strong> ${isAdmin?'<span class="badge text-bg-warning">Admin</span>':""}</div>
   <button class="btn btn-sm btn-outline-secondary" id="btnKeluar"><i class="bi bi-box-arrow-right"></i> Keluar</button></div>
-  <nav class="nav nav-pills mb-4 app-tabs">${tab("pesanan","bi-list-check","Pesanan saya")}${tab("baru","bi-plus-circle","Pesanan baru")}${isAdmin?tab("admin","bi-speedometer2","Admin"):""}</nav>
+  <nav class="nav nav-pills mb-4 app-tabs">${tab("pesanan","bi-list-check","Pesanan saya")}${tab("baru","bi-plus-circle","Pesanan baru")}${tab("cek","bi-search","Cek status")}${isAdmin?tab("admin","bi-speedometer2","Admin"):""}</nav>
   <div id="view">${inner}</div>`;
  $("#btnKeluar").onclick=async()=>{await sb.auth.signOut()};
 }
@@ -43,6 +43,7 @@ function renderAuth(mode="masuk",pesan=""){
   <div id="aErr" class="text-danger small mb-2" hidden></div>
   <button class="btn btn-primary w-100" id="aBtn">${daftar?"Daftar":"Masuk"}</button>
  </form>
+ <div class="text-center small mt-3 mb-2"><a href="#/cek"><i class="bi bi-search"></i> Cek status dengan kode (tanpa login)</a></div>
  <div class="text-center small mt-3">${daftar?'Sudah punya akun? <a href="#/masuk">Masuk</a>':'Belum punya akun? <a href="#/daftar">Daftar</a>'}</div></div>`;
  $("#fAuth").onsubmit=async e=>{e.preventDefault();
   const em=$("#aEmail").value.trim(),pw=$("#aPass").value,er=$("#aErr");er.hidden=true;
@@ -171,10 +172,38 @@ function drawAdmin(){
    if(error){toast(errMsg(error),"danger");return}window.open(data.signedUrl,"_blank","noopener")}});
 }
 
+
+/* ---------- Cek status dengan kode (tanpa login) ---------- */
+const normKode=v=>{v=String(v||"").trim().toUpperCase().replace(/\s+/g,"");if(/^[A-Z0-9]{6}$/.test(v))v="DTX-"+v;return v};
+function renderCek(kodeAwal){
+ const isi=`<form id="fCek" class="cardx" novalidate><h5 class="mb-1">Cek status pesanan</h5>
+  <p class="small text-secondary">Masukkan kode order, misalnya <strong>DTX-AB12CD</strong>. Tidak perlu login.</p>
+  <div class="input-group"><input id="cKode" class="form-control" placeholder="DTX-XXXXXX" maxlength="14" autocomplete="off" required><button class="btn btn-primary" type="submit"><i class="bi bi-search"></i> Cek</button></div>
+  <div id="cErr" class="text-danger small mt-2" hidden>Format kode tidak sesuai. Contoh: DTX-AB12CD.</div></form>
+  <div id="cHasil" class="mt-3" aria-live="polite"></div>`;
+ if(user)shell("cek",isi);
+ else APP.innerHTML=`<div class="mx-auto" style="max-width:640px">${isi}<div class="cardx mt-4 text-center"><h6 class="mb-1">Mau memesan?</h6><p class="small text-secondary">Masuk atau daftar untuk membuat pesanan dan mengunggah file tugas.</p><a href="#/masuk" class="btn btn-primary me-2">Masuk</a><a href="#/daftar" class="btn btn-outline-primary">Daftar</a></div></div>`;
+ const jalan=async raw=>{
+  const kode=normKode(raw),er=$("#cErr"),box=$("#cHasil");$("#cKode").value=kode;
+  if(!/^DTX-[A-Z0-9]{6}$/.test(kode)){er.hidden=false;box.innerHTML="";return}
+  er.hidden=true;box.innerHTML='<div class="text-center py-3"><div class="spinner-border text-primary"></div></div>';
+  const wa=`https://wa.me/${WA}?text=${encodeURIComponent("Halo Detectra, saya ingin menanyakan status order dengan kode "+kode+".")}`;
+  const btn=`<a class="btn btn-outline-success mt-3" href="${esc(wa)}" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Tanya admin lewat WhatsApp</a>`;
+  let o=null;
+  try{const {data,error}=await sb.rpc("cek_status",{p_kode:kode});if(error)throw error;o=data&&data[0]}catch(x){box.innerHTML=`<div class="alert alert-danger">${esc(errMsg(x))}</div>`;return}
+  if(!o){box.innerHTML=`<div class="cardx"><h5 class="mb-1">Kode belum ditemukan</h5><p class="small text-secondary mb-0">Kode <strong>${esc(kode)}</strong> tidak ada. Pastikan kodenya benar, atau tanyakan ke admin.</p>${btn}</div>`;return}
+  box.innerHTML=`<div class="cardx"><div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3"><div><div class="small text-secondary">Kode order</div><h4 class="mb-0 text-primary">${esc(o.kode)}</h4></div>${stBadge(o.status)}</div>${timeline(o.status)}${o.catatan_admin?`<div class="est small mt-2"><strong>Catatan admin:</strong> ${esc(o.catatan_admin)}</div>`:""}${o.updated_at?`<div class="small text-secondary mt-2">Diperbarui ${fmtTgl(o.updated_at)}</div>`:""}${btn}</div>`;
+ };
+ $("#fCek").onsubmit=e=>{e.preventDefault();jalan($("#cKode").value)};
+ if(kodeAwal)jalan(kodeAwal);
+}
+
 /* ---------- Router aplikasi ---------- */
 async function route(){
  if(!CONFIGURED){renderSetup();return}
  const h=location.hash.replace(/^#\/?/,""),[page,arg]=h.split("/");
+ if(page==="cek")return renderCek(arg);
+ if(!user&&page===""){renderCek();return}
  if(!user){renderAuth(page==="daftar"?"daftar":"masuk");return}
  if(page==="baru")return renderNew();
  if(page==="detail"&&arg)return renderDetail(arg);
